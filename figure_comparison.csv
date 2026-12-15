@@ -1,0 +1,23 @@
+panel,element,n_plotted,n_file,n_agree,tolerance,largest_difference,note
+Fig. 2I Res. (nm),Q3 (box top) vs file,1,1,1,0.0719,0.00472,"figure 523.317, file 523.322"
+Fig. 2I Res. (nm),median vs file,1,1,1,0.0719,0.0203,"figure 521.784, file 521.764"
+Fig. 2I Res. (nm),Q1 (box bottom) vs file,1,1,1,0.0719,0.0371,"figure 520.012, file 520.049"
+Fig. 2I fwhm (nm),Q3 (box top) vs file,1,1,1,0.0386,0.0061,"figure 52.086, file 52.080"
+Fig. 2I fwhm (nm),median vs file,1,1,1,0.0386,0.00666,"figure 51.622, file 51.616"
+Fig. 2I fwhm (nm),Q1 (box bottom) vs file,1,1,1,0.0386,0.011,"figure 50.695, file 50.706"
+Fig. 2I ratio (%),Q3 (box top) vs file,1,1,1,0.129,0.0525,"figure 68.676, file 68.729"
+Fig. 2I ratio (%),median vs file,1,1,1,0.129,0.00873,"figure 66.086, file 66.078"
+Fig. 2I ratio (%),Q1 (box bottom) vs file,1,1,1,0.129,0.0561,"figure 63.712, file 63.768"
+Fig. 3C,file points (t <= 30 min) with a plotted dot at their position,,300,300,0.14 (3 px),,"control with each segment's values reversed: 114 of 300; the axis ends at 30 min, the file runs to 36.5 min (65 points beyond)"
+Fig. 4A,bar height vs file mean,10,10,10,0.0393,0.03,bar top minus file mean: median +0.0125
+Fig. 4A,error-bar caps vs file mean ± 2 SD,9,10,0,0.0393,0.202,caps read on 9 of 10 bars; median |difference| 0.066
+Fig. 4A,error-bar caps vs file min and max,9,10,8,0.0393,0.226,caps read on 9 of 10 bars; median |difference| 0.00453
+Fig. 4B,bar height vs file mean,3,3,3,0.0393,0.0268,bar top minus file mean: median +0.023
+Fig. 4B,error-bar caps vs file mean ± 2 SD,2,3,0,0.0393,0.0953,caps read on 2 of 3 bars; median |difference| 0.0371
+Fig. 4B,error-bar caps vs file min and max,2,3,2,0.0393,0.0103,caps read on 2 of 3 bars; median |difference| 0.00764
+Fig. 4C,bar height vs file mean,18,18,17,0.021,0.0265,bar top minus file mean: median +0.00877
+Fig. 4C,error-bar caps vs file mean ± 2 SD,18,18,1,0.021,0.109,caps read on 18 of 18 bars; median |difference| 0.0285
+Fig. 4C,error-bar caps vs file min and max,18,18,18,0.021,0.00523,caps read on 18 of 18 bars; median |difference| 0.00163
+Fig. 5B,sensor bars: bar height vs file mean,30,30,25,10.2,20.8,bar top minus file mean: median +6.29
+Fig. 5B,control bars: bar height vs file mean,30,30,0,10.2,25.8,"bar top minus file mean: median +14.9; these narrow bars are covered by their dots, so the reading is the highest row below the dots and the error bar"
+Fig. 5B,cells with a round offset: black dot at the published value,,41,41,1.5 px (6 units),,a dot at the generated value instead: 6 of 41
